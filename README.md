@@ -12,11 +12,11 @@ Corella, Navarra, Spain — [LinkedIn](https://www.linkedin.com/in/jowigutierrez
 
 ## Currently
 
-Building **Roll Replay** — computer vision for grappling: track two athletes in a roll, draw their trails on the mat, and turn a training clip into shareable analytics. YOLO11 + ByteTrack + OpenCV.
+Building **Roll Replay** — computer vision for grappling: track two athletes in a roll, draw their trails on the mat, and turn a training clip into shareable analytics. YOLO11 + Ultralytics Tracker + OpenCV.
 
 ## Featured
 
-- **[Roll Replay](https://github.com/hackedbywoji/roll-replay)**: computer vision for grappling — track two athletes, draw their trails on the mat, turn a training clip into shareable analytics. YOLO11 + ByteTrack, with a demo video and real run stats.
+- **[Roll Replay](https://github.com/hackedbywoji/roll-replay)**: computer vision for grappling — track two athletes, draw their trails on the mat, turn a training clip into shareable analytics. YOLO11 + Ultralytics Tracker, with a demo video and real run stats.
 - **[VPS as code](https://github.com/hackedbywoji/vps-as-code)**: a company's whole server estate in Git: single public entry point, pinned versions, monitored, backed up, rebuildable.
 - **[Internal CRM and ERP](https://github.com/hackedbywoji/internal-crm-erp)**: CRM and ERP for a three-founder company, deployed on its own server: Next.js and Postgres, closed sign-up, email-link access, CI-gated merges.
 - **[Offline POS](https://github.com/hackedbywoji/offline-pos-case-study)**: an offline point-of-sale for a small shop, with a local AI that turns product photos into catalogue photos.
@@ -27,4 +27,15 @@ The Kortem code is private and shared, so it is presented as case studies, each 
 
 ## Stack
 
-Linux · Docker · networking and backups · Python · TypeScript · Next.js · FastAPI · Postgres · Playwright · Azure · LLM agents · Microsoft 365 and Graph
+[![Linux](https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white)](https://www.linux.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
+[![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
+[![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?logo=microsoft&logoColor=white)](https://www.microsoft.com/microsoft-365)
+
+Plus: networking, backups and LLM agents.

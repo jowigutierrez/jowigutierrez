@@ -12,11 +12,11 @@ Corella, Navarra, España — [LinkedIn](https://www.linkedin.com/in/jowigutierr
 
 ## Actualmente
 
-Desarrollando **Roll Replay** — visión por computador para grappling: sigue a los dos atletas en un roll, dibuja sus recorridos sobre el tatami y convierte un clip de entrenamiento en analítica para compartir. YOLO11 + ByteTrack + OpenCV.
+Desarrollando **Roll Replay** — visión por computador para grappling: sigue a los dos atletas en un roll, dibuja sus recorridos sobre el tatami y convierte un clip de entrenamiento en analítica para compartir. YOLO11 + Ultralytics Tracker + OpenCV.
 
 ## Destacados
 
-- **[Roll Replay](https://github.com/hackedbywoji/roll-replay)**: visión por computador para grappling — sigue a los dos atletas, dibuja sus recorridos sobre el tatami y convierte un clip de entrenamiento en analítica para compartir. YOLO11 + ByteTrack, con vídeo demo y estadísticas reales.
+- **[Roll Replay](https://github.com/hackedbywoji/roll-replay)**: visión por computador para grappling — sigue a los dos atletas, dibuja sus recorridos sobre el tatami y convierte un clip de entrenamiento en analítica para compartir. YOLO11 + Ultralytics Tracker, con vídeo demo y estadísticas reales.
 - **[VPS as code](https://github.com/hackedbywoji/vps-as-code)**: todo el parque de servidores de una empresa en Git: un único punto de entrada público, versiones fijadas, monitorizado, con copias y reconstruible.
 - **[CRM y ERP interno](https://github.com/hackedbywoji/internal-crm-erp)**: CRM y ERP para una empresa de tres fundadores, desplegado en su propio servidor: Next.js y Postgres, registro cerrado, acceso por enlace de correo, fusiones protegidas por CI.
 - **[Offline POS](https://github.com/hackedbywoji/offline-pos-case-study)**: TPV sin internet para una tienda pequeña, con una IA local que convierte fotos de producto en fotos de catálogo.
@@ -27,4 +27,15 @@ El código de Kortem es privado y compartido, así que se presenta como casos de
 
 ## Stack
 
-Linux · Docker · redes y copias de seguridad · Python · TypeScript · Next.js · FastAPI · Postgres · Playwright · Azure · agentes LLM · Microsoft 365 y Graph
+[![Linux](https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white)](https://www.linux.org/)
+[![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
+[![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)](https://playwright.dev/)
+[![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
+[![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?logo=microsoft&logoColor=white)](https://www.microsoft.com/microsoft-365)
+
+Además: redes, copias de seguridad y agentes LLM.
