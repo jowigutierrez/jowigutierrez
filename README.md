@@ -16,12 +16,12 @@ Building **Roll Replay** — computer vision for grappling: track two athletes i
 
 ## Featured
 
-- **[Roll Replay](https://github.com/hackedbywoji/roll-replay)**: computer vision for grappling — track two athletes, draw their trails on the mat, turn a training clip into shareable analytics. YOLO11 + Ultralytics Tracker, with a demo video and real run stats.
-- **[VPS as code](https://github.com/hackedbywoji/vps-as-code)**: a company's whole server estate in Git: single public entry point, pinned versions, monitored, backed up, rebuildable.
-- **[Internal CRM and ERP](https://github.com/hackedbywoji/internal-crm-erp)**: CRM and ERP for a three-founder company, deployed on its own server: Next.js and Postgres, closed sign-up, email-link access, CI-gated merges.
-- **[Offline POS](https://github.com/hackedbywoji/offline-pos-case-study)**: an offline point-of-sale for a small shop, with a local AI that turns product photos into catalogue photos.
-- **[nbus-telegram-bot](https://github.com/hackedbywoji/nbus-telegram-bot)**: async Playwright and Telegram bot in Docker that books a recurring bus ticket in seconds.
-- **[Kortem Chat](https://github.com/hackedbywoji/kortem-chat-case-study)**: a WhatsApp booking assistant built by a team of three. My part: AI agent design, APIs and product visual identity.
+- **[Roll Replay](https://github.com/jowigutierrez/roll-replay)**: computer vision for grappling — track two athletes, draw their trails on the mat, turn a training clip into shareable analytics. YOLO11 + Ultralytics Tracker, with a demo video and real run stats.
+- **[VPS as code](https://github.com/jowigutierrez/vps-as-code)**: a company's whole server estate in Git: single public entry point, pinned versions, monitored, backed up, rebuildable.
+- **[Internal CRM and ERP](https://github.com/jowigutierrez/internal-crm-erp)**: CRM and ERP for a three-founder company, deployed on its own server: Next.js and Postgres, closed sign-up, email-link access, CI-gated merges.
+- **[Offline POS](https://github.com/jowigutierrez/offline-pos-case-study)**: an offline point-of-sale for a small shop, with a local AI that turns product photos into catalogue photos.
+- **[nbus-telegram-bot](https://github.com/jowigutierrez/nbus-telegram-bot)**: async Playwright and Telegram bot in Docker that books a recurring bus ticket in seconds.
+- **[Kortem Chat](https://github.com/jowigutierrez/kortem-chat-case-study)**: a WhatsApp booking assistant built by a team of three. My part: AI agent design, APIs and product visual identity.
 
 The Kortem code is private and shared, so it is presented as case studies, each with what I built.
 
