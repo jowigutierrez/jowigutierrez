@@ -12,11 +12,11 @@ Corella, Navarra, Spain — [LinkedIn](https://www.linkedin.com/in/jowigutierrez
 
 ## Currently
 
-Building **Roll Replay** — computer vision for grappling: track two athletes in a roll, draw their trails on the mat, and turn a training clip into shareable analytics. YOLO11 + Ultralytics Tracker + OpenCV.
+**Roll Replay**: a Brazilian jiu-jitsu position classifier I trained in PyTorch. From video of two athletes it names the position frame by frame (guard, mount, side control, back, turtle, takedown...; 18 classes). On camera views it never saw in training it scores **test macro-F1 0.7691** (accuracy 0.8244, 43,901 frames, one run with frozen settings). Data: the [Ljubljana BJJ Positions dataset](https://vicos.si/resources/jiujitsu/) (University of Ljubljana, CC BY-NC-SA 4.0). Person detection and pose come from pretrained YOLO11. Next: making it work on real competition video.
 
 ## Featured
 
-- **[Roll Replay](https://github.com/jowigutierrez/roll-replay)**: computer vision for grappling — track two athletes, draw their trails on the mat, turn a training clip into shareable analytics. YOLO11 + Ultralytics Tracker, with a demo video and real run stats.
+- **[Roll Replay](https://github.com/jowigutierrez/roll-replay)**: BJJ position classifier: a temporal pose network trained from scratch and a fine-tuned EfficientNet-B0, fused and smoothed with an HMM. Test macro-F1 0.7691 over 18 classes. Code, tests and Docker on GitHub; [weights on Hugging Face](https://huggingface.co/jowigutierrez/bjj-position-classifier). It started as an athlete tracker on pretrained YOLO11.
 - **[VPS as code](https://github.com/jowigutierrez/vps-as-code)**: a company's whole server estate in Git: single public entry point, pinned versions, monitored, backed up, rebuildable.
 - **[Internal CRM and ERP](https://github.com/jowigutierrez/internal-crm-erp)**: CRM and ERP for a three-founder company, deployed on its own server: Next.js and Postgres, closed sign-up, email-link access, CI-gated merges.
 - **[Offline POS](https://github.com/jowigutierrez/offline-pos-case-study)**: an offline point-of-sale for a small shop, with a local AI that turns product photos into catalogue photos.
@@ -30,6 +30,12 @@ The Kortem code is private and shared, so it is presented as case studies, each 
 [![Linux](https://img.shields.io/badge/Linux-000000?logo=linux&logoColor=white)](https://www.linux.org/)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
+[![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)](https://opencv.org/)
+[![Ultralytics YOLO11](https://img.shields.io/badge/Ultralytics_YOLO11-111F68)](https://docs.ultralytics.com/)
+[![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?logo=huggingface&logoColor=black)](https://huggingface.co/jowigutierrez)
+[![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)](https://streamlit.io/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
@@ -38,4 +44,4 @@ The Kortem code is private and shared, so it is presented as case studies, each 
 [![Azure](https://img.shields.io/badge/Azure-0078D4?logo=microsoftazure&logoColor=white)](https://azure.microsoft.com/)
 [![Microsoft 365](https://img.shields.io/badge/Microsoft_365-D83B01?logo=microsoft&logoColor=white)](https://www.microsoft.com/microsoft-365)
 
-Plus: networking, backups and LLM agents.
+Plus: computer vision, networking, backups and LLM agents.
