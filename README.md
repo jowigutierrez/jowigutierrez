@@ -16,6 +16,7 @@ Corella, Navarra, Spain — [LinkedIn](https://www.linkedin.com/in/jowigutierrez
 
 ## Featured
 
+- **[Hadamard records](https://github.com/jowigutierrez/hadamard-records)**: three maximal-determinant world records in one day (81×81 +13.46%, 109×109 +2.38%, 117×117 +0.59%), directing AI agents. Accepted in [Leaps in Bounds](http://leapsinbounds.org/families/hadamard-maxdet/) after exact verification and review, with an exact check in seconds.
 - **[Roll Replay](https://github.com/jowigutierrez/roll-replay)**: BJJ position classifier: a temporal pose network trained from scratch and a fine-tuned EfficientNet-B0, fused and smoothed with an HMM. Test macro-F1 0.7691 over 18 classes. Code, tests and Docker on GitHub; [weights on Hugging Face](https://huggingface.co/jowigutierrez/bjj-position-classifier). It started as an athlete tracker on pretrained YOLO11.
 - **[VPS as code](https://github.com/jowigutierrez/vps-as-code)**: a company's whole server estate in Git: single public entry point, pinned versions, monitored, backed up, rebuildable.
 - **[Internal CRM and ERP](https://github.com/jowigutierrez/internal-crm-erp)**: CRM and ERP for a three-founder company, deployed on its own server: Next.js and Postgres, closed sign-up, email-link access, CI-gated merges.
